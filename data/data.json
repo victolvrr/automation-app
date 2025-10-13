@@ -1,0 +1,21 @@
+{
+  "checkout": {
+    "full_name": "Victor Oliveira",
+    "address_line_1": "Rua do Apolo, 123",
+    "address_line_2": "Apto 101",
+    "city": "Recife",
+    "state": "PE",
+    "zip_code": "50000-000",
+    "country": "Brasil"
+  },
+  "payment": {
+    "card_holder": "Victor Oliveira",
+    "card_number": "1111111111111111",
+    "expiration_date": "12/30",
+    "security_code": "123"
+  },
+  "login": {
+    "username": "bod@example.com",
+    "password": "10203040"
+  }
+}
